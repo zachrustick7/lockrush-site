@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deep Bean has moved</title>
+<link rel="canonical" href="https://beandiver.com/">
+<meta property="og:title" content="Deep Bean">
+<meta property="og:description" content="One bean. One breath of air. One very hungry ocean. Dive, fish, mine and fight sea monsters, free in your browser.">
+<meta property="og:url" content="https://beandiver.com/">
+<meta property="og:image" content="https://beandiver.com/preview.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<style>body{margin:0;min-height:100vh;display:grid;place-content:center;text-align:center;background:#0b3142;color:#fff;font:18px system-ui,sans-serif}a{color:#ffd65c}</style>
+<script>
+// The game lives at beandiver.com now. Saves belong to an address, so take them along. The ones here are left as they are.
+let to = 'https://beandiver.com/' + location.search.replace(/=new\b/, '');
+try {
+  const bring = {}; for (const k of ['deepbean.save.v1', 'deepbean.run.v1', 'deepbean.almost.v1']) { const v = localStorage.getItem(k); if (v) bring[k] = v; }
+  if (Object.keys(bring).length) to += '#bring=' + encodeURIComponent(JSON.stringify(bring));
+} catch (e) { /* no storage: nothing to bring */ }
+location.replace(to);
+</script></head>
+<body><p>Deep Bean has moved to <a href="https://beandiver.com/">beandiver.com</a></p></body></html>
